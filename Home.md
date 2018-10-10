@@ -14,6 +14,10 @@ On the Cortex M4 side the Zephyr RTOS is supported with extra changes on the top
 
 For the WaRP7 hardware platform, the Zephyr binary image is copied to the `/boot` partition of the Linux image and it is processed by the `meta-ipc/recipes-ipc/zephyr/zephyr-rpmsglite-bin_1.0.bb` recipe.
 
-At the boot time the u-boot running on the A7 core is responsible for enabling, loading the Zephyr image and starting the M4 core.
+At the boot time, the u-boot running on the A7 core is responsible for enabling, loading the Zephyr image and starting the M4 core.
 
 The WaRP7 board provides on its micro USB port (J1 connector) access to the serial console ports of the A7 (ttyUSB0) and M4 (ttyUSB1) cores.
+
+As a part of the rootfs initialization, the `imx_rpmsg_tty` module is loaded automatically and the `/dev/ttyRPMSG` file is created. The microcom app can be used to send and receive data to/from the A7 and M4 cores.
+
+The Zephyr sample application provided for the M4 will echo the received data and prepend the `"echo: "` string. 
