@@ -18,7 +18,7 @@ repo sync
 3. Fetch meta-ipc layer (**sumo** branch):
 ```
 cd fsl-community-bsp/sources
-git clone -b sumo https://github.com/diegosueiro/meta-ipc
+git clone -b sumo https://github.com/diegosueiro/meta-ipc.git
 ```
 
 
