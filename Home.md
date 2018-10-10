@@ -1,4 +1,4 @@
-Welcome to the meta-ipc wiki!
+# Welcome to the meta-ipc wiki!
 
 The Yocto/Openembedded meta-ipc layer aims to provide reference hardware platforms, recipes and images for embedded applications running on Hybrid Multi-Processor (HMP) environments which demand inter-processor communication between the asynchronous cores. The application core is running a Linux system (master) and the other(s) core(s) (remote) a baremetal or RTOS. The RPMsg is the transport layer used for this communication.
 
