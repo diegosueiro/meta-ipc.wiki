@@ -21,7 +21,6 @@ cd fsl-community-bsp/sources
 git clone -b sumo https://github.com/diegosueiro/meta-ipc.git
 ```
 
-
 ## Image Build
 1. Source the environment (using the WaRP7 as the MACHINE)
 ```
@@ -58,7 +57,7 @@ The result image is located at `fsl-community-bsp/build/tmp/deploy/images/imx7s-
 * libusb: http://libusb.org/ (if you are in a Debian distribution then you can get it via libusb-dev and libusb-1.0-0-dev)
 2. Put WaRP7 board in USB download mode:
 * Remove the CPU board from the base board then put switch 2 in the upper position
-* Connect a micro USB cable in the J1 port between the host PC and WaRP7. This is the console serial port access
+* Connect a micro USB cable in the J1 port between the host PC and WaRP7. This is the console serial port access (ttyUSB0)
 * Connect a USB cable between the OTG WaRP7 port and the host PC
 3. Load u-boot.imx into the WaRP7 with imx_usb tool:
 ```
